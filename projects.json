@@ -138,7 +138,7 @@
     "summary": "StillWaters 2.0 serene mobile-first Christian sanctuary uniting Warm Ivory & Dark Evergreen themes, World English Bible (WEB) reading with highlights & reading plans, Samson living-light AI companion, private faith journals, and moderated Community fellowship with a Three.js 3D Network Atlas.",
     "highlights": [
       "5-tab mobile navigation (Today · Samson · Bible · Community · You) with Fraunces & DM Sans typography, owned landscape nature imagery, guided breathwork/reflection modals, and OS reduced-motion support",
-      "Full-screen Deep Forest Samson sanctuary featuring animated SVG Golden Cross emblem, 6 explicit voice states, AI reflection-vs-Scripture separation, daily fair-use caps, inspectable/deletable prayer memory, and Gemini + ElevenLabs integration",
+      "Full-screen Deep Forest Samson speaking sanctuary featuring a non-scrollable Three.js 3D ferrofluid orb surrounding an illuminated Gold Cross, pushed floating Bible verse overlays, calmer 144 WPM Enceladus Gemini Neural TTS voice, and inspectable/deletable prayer memory",
       "Light Ivory / Sepia / Evening Bible reader with dynamic font sizing, highlights & study notes, chronological Following & privacy-default Prayer feeds, Report/Mute/Block moderation, Christian Group profiles, and Three.js 3D US/World Community Atlas"
     ],
     "stack": ["React Native", "Expo SDK 58", "TypeScript", "Fraunces & DM Sans", "Three.js", "us-atlas", "react-native-svg", "expo-haptics", "expo-audio", "ElevenLabs", "Gemini API"],
