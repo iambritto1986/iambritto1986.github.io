@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "claimcoda",
     "index": "01",
@@ -140,9 +140,9 @@
       "5-tab mobile navigation (Today · Samson · Bible · Community · You) with Fraunces & DM Sans typography, owned landscape nature imagery, guided breathwork/reflection modals, and OS reduced-motion support",
       "Full-screen Deep Forest Samson speaking sanctuary featuring a non-scrollable Three.js 3D ferrofluid orb surrounding an illuminated Gold Cross, pushed floating Bible verse overlays, calmer 144 WPM Enceladus Gemini Neural TTS voice, and inspectable/deletable prayer memory",
       "Light Ivory / Sepia / Evening Bible reader with dynamic font sizing, highlights & study notes, chronological Following & privacy-default Prayer feeds, Report/Mute/Block moderation, Christian Group profiles, and Three.js 3D US/World Community Atlas",
-      "Release-hardened for App Store: opt-in AI consent gating chat and voice, a Cloudflare Worker AI proxy so release builds ship no provider keys, and client- and server-side crisis (988) handling for self-harm language"
+      "Release-hardened for App Store: opt-in AI consent gating chat and voice, a Node.js AI proxy (Render) so release builds ship no provider keys, and client- and server-side crisis (988) handling for self-harm language"
     ],
-    "stack": ["React Native", "Expo SDK 58", "TypeScript", "Fraunces & DM Sans", "Three.js", "us-atlas", "react-native-svg", "expo-haptics", "expo-audio", "ElevenLabs", "Gemini API", "Cloudflare Workers"],
+    "stack": ["React Native", "Expo SDK 58", "TypeScript", "Fraunces & DM Sans", "Three.js", "us-atlas", "react-native-svg", "expo-haptics", "expo-audio", "ElevenLabs", "Gemini API", "Render"],
     "url": null,
     "cta": "Private Codebase · Demo on Request"
   }
