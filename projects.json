@@ -31,13 +31,13 @@
     "accent": "#06b6d4",
     "accentRgb": "6, 182, 212",
     "categories": ["ai", "desktop"],
-    "summary": "AI resume tailoring and live voice interview preparation platform under Singularity Insight. Tailors resumes to job descriptions with individual accept/reject control and watermark-free ATS-safe PDF/DOCX exports.",
+    "summary": "AI interview coach, living portfolio page, and ATS resume tailoring platform under Singularity Insight. Combines live voice mock interviews with Aadhya, shareable talking portfolios with animated showreels, and line-by-line resume tailoring with watermark-free PDF/DOCX exports.",
     "highlights": [
-      "Line-by-line bullet review—AI never silently rewrites a user's resume",
-      "Live voice mock interviews grounded in resume history with AI coach Aadhya",
-      "8-theme dashboard, Application Tracker, Stripe billing & Electron packaging"
+      "Live voice mock interviews & career coaching grounded in resume history with AI coach Aadhya",
+      "Living portfolio pages (/p/handle) with grounded Q&A in your own words, confirmed impact charts & animated reels",
+      "Line-by-line bullet review, 6-platform ATS X-Ray scoring, Stripe billing & Electron packaging"
     ],
-    "stack": ["React 19", "Express", "Firebase", "Gemini Live", "Stripe", "Electron"],
+    "stack": ["React 19", "Three.js", "Express", "Firebase", "Gemini Live", "Stripe", "Electron"],
     "url": null,
     "cta": "Private Codebase · Demo on Request"
   },
