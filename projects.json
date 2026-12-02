@@ -54,8 +54,8 @@
     "categories": ["ai", "desktop"],
     "summary": "A living Windows desktop companion (Oliver, Aria, and Bubba)—not a static timer widget. Walks across the screen, sits on the taskbar edge during focus sessions, and interacts via voice and break quizzes.",
     "highlights": [
-      "Frameless always-on-top Tauri 2 + Rust window with transparent VP9 video & 3D GLB states",
-      "On-device Vosk wake-word detection with cost-guarded ElevenLabs voice sessions",
+      "Frameless always-on-top Tauri 2 + Rust window with transparent VP9 video & multi-outfit 3D GLB character wardrobe (Aria casual, evening, party & run states)",
+      "On-device Vosk wake-word detection with proactive nudges & cost-guarded ElevenLabs voice sessions",
       "Gemini break quizzes & Render PostgreSQL persistence with Clerk auth"
     ],
     "stack": ["Tauri 2", "Rust", "React 19", "Three.js", "ElevenLabs", "PostgreSQL"],
@@ -145,5 +145,26 @@
     "stack": ["React Native", "Expo SDK 58", "TypeScript", "Fraunces & DM Sans", "Three.js", "us-atlas", "react-native-svg", "expo-haptics", "expo-audio", "ElevenLabs", "Gemini API", "Render"],
     "url": null,
     "cta": "Private Codebase · Demo on Request"
+  },
+  {
+    "id": "line-of-sight",
+    "index": "08",
+    "title": "Line of Sight (LOS)",
+    "subtitle": "Executive KPI & Workstream Governance",
+    "visibility": "private",
+    "badge": "Private · Enterprise",
+    "domain": "Executive Operations · BI",
+    "accent": "#14b8a6",
+    "accentRgb": "20, 184, 166",
+    "categories": ["enterprise"],
+    "summary": "Unified executive KPI command center across Operations, Financial, Marketing, and Member workstreams, pairing scoped workstream-lead submission portals with live target-gap tracking.",
+    "highlights": [
+      "Executive Needs-Attention gap ranking across 7D, MTD, 30D, QTD, YTD, and 12M periods with interactive drill-down charts",
+      "Scoped workstream-lead submission links (?submit=...) with CSV template validation, document attachments & overdue tracking",
+      "Zero-dependency local PowerShell server with seamless Azure Static Web Apps, Azure Functions, Entra ID & Blob Storage backend"
+    ],
+    "stack": ["JavaScript", "Azure Static Web Apps", "Azure Functions", "Azure Blob Storage", "Microsoft Entra ID", "PowerShell"],
+    "url": null,
+    "cta": "Private Codebase · Walkthrough on Request"
   }
 ]
